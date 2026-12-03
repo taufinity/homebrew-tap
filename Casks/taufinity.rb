@@ -1,6 +1,6 @@
 cask "taufinity" do
-  version "0.6.29"
-  sha256 "a3537e336d0ee521cd4f729d94df15d91f6e68bc8aa527e9d1a33620155cabaf"
+  version "0.6.30"
+  sha256 "8c7b9bd0ab43ae402f91676af4f3da6b935bcf90a790d72330858e098eddf154"
 
   url "https://github.com/taufinity/cli/releases/download/v#{version}/taufinity_darwin_installer.pkg"
   name "Taufinity CLI"
